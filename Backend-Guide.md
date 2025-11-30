@@ -117,6 +117,13 @@ Runs the application in the background and sends logs to `/var/log/app/nohup.out
 nohup java -Dspring.profiles.active=prod -jar datastore-0.0.7.jar > /var/log/app/nohup.out 2>&1 &
 ```
 
+Check the process is running or not, if it is not rerun the above command `nohub`
+
+```
+ps aux | grep jar
+```
+
+
 ---
 
 ## 🎉 Backend is now running!
