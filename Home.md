@@ -1,13 +1,13 @@
-# EduTrack Pro — Home
+# 🎓 **EduTrack Pro — Home**
 
-Welcome to the official Wiki.
+Welcome to the official Wiki! 🎉
+Navigate through the sections below:
 
-See sections:
-- [[Getting-Started]]
-- [[Architecture]]
-- [[Backend-Guide]]
-- [[Frontend-Guide]]
-- [[Deployment-Guide]]
-- [[API-Documentation]]
-- [[Troubleshooting]]
-- [[FAQ]]
+* 📘 [[Getting-Started]]
+* 🏗️ [[Architecture]]
+* ⚙️ [[Backend-Guide]]
+* 🖥️ [[Frontend-Guide]]
+* 🚀 [[Deployment-Guide]]
+* 🔌 [[API-Documentation]]
+* 🩺 [[Troubleshooting]]
+* ❓ [[FAQ]]
