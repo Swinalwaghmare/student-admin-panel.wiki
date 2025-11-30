@@ -76,7 +76,7 @@ mv target/datastore-0.0.7.jar /root
 ### 📁 **Go to root file**
 
 ```
-cd ../..
+cd ..
 ```
 
 ### 🔗 **Database URL**
