@@ -69,7 +69,6 @@ This will generate a `.jar` file inside the **target/** folder.
 ```
 mv target/datastore-0.0.7.jar /root
 ```
-
 ---
 
 ## 🌐 **9. Configure Database Environment Variables**
@@ -79,8 +78,6 @@ mv target/datastore-0.0.7.jar /root
 ```
 cd ../..
 ```
-
----
 
 ### 🔗 **Database URL**
 
