@@ -74,6 +74,14 @@ mv target/datastore-0.0.7.jar /root
 
 ## 🌐 **9. Configure Database Environment Variables**
 
+### 📁 **Go to root file**
+
+```
+cd ../..
+```
+
+---
+
 ### 🔗 **Database URL**
 
 (Set the MySQL RDS connection URL)
