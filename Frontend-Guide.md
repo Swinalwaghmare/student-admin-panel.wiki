@@ -87,6 +87,7 @@ vi /etc/systemd/system/frontend.service
 ```
 
 Paste the following configuration:
+- If you have not created internal load balancer create one or give the `PRIVATE IP:8084` inside the `Environment`
 
 ```
 [Unit]
