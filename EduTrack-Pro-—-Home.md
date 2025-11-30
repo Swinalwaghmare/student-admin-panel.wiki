@@ -1,4 +1,4 @@
-# 🎓 **EduTrack Pro — Home**
+# 🎓 
 
 Welcome to the official Wiki! 🎉
 Navigate through the sections below:
