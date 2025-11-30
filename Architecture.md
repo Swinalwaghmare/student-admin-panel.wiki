@@ -1,5 +1,3 @@
 # Architecture
 
-Frontend → Backend → MySQL
-
-Deployment: ALB → Nginx → Streamlit → Backend.
+![alt](https://github.com/Swinalwaghmare/student-admin-panel/blob/main/images/architecture.png)
