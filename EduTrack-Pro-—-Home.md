@@ -1,5 +1,3 @@
-# EduTrack Pro — Home
-
 Welcome to the official Wiki.
 
 See sections:
