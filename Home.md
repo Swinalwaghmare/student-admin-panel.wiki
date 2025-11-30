@@ -7,7 +7,3 @@ See sections:
 - [[Architecture]]
 - [[Backend-Guide]]
 - [[Frontend-Guide]]
-- [[Deployment-Guide]]
-- [[API-Documentation]]
-- [[Troubleshooting]]
-- [[FAQ]]
